@@ -24,6 +24,8 @@
 # premier lancement et config du launcher docker
 
 - lancer l'application une première fois en automatique via intellij afin qu'il récupère toutes les dépendances
+- une demande d'autorisation pour lambok sera demandé la première fois cliquer sur enable une fois et ça suffira 
+![](https://github.com/achot-barseghyan/showtime_API/blob/devops2/readme-img/enable-lambok.png)
 
 - pour ce faire rendez-vous dans src/main/java/com.m2i.showtime.yak/ShowTimeApplication.java 
 ![](https://github.com/achot-barseghyan/showtime_API/blob/devops2/readme-img/file_start_location_intellij.png)
@@ -84,3 +86,6 @@ docker-compose build --no-cache puis docker-compose up -d
 =>etape 3 - hard reset
 
 - docker system prune -a (attention cette commande supprime tout vos containers,volumes,images inactifs ) puis reproduire l'étape 2
+
+
+### en cas de problème dans intellij suite à pull fermé et réouvrir l'IDE
