@@ -16,6 +16,7 @@
    en commençant à taper dans "Run Anything"  le debut la commande soit :  "mvn l" vous devriez voir la commande apparaître il suffit juste de cliquer et 
    confirmer l'action .
 
+
   - La dernière condition est d'avoir compilé l'application avec réussite une première fois afin que votre postgresql local soit à jours des migrations 
     présente dans le dossier migrations , à chaque compilation liquibase vérifie le dossier et compare avec ce qui est en base de donnée pour savoir si 
     une migration a déjà été exécuter ou non  .
@@ -77,3 +78,7 @@ En cas de tentative de création avec aucune modification vous devriez avoir une
 ![step_10](https://user-images.githubusercontent.com/49430562/199614988-086416ca-9227-44be-bc19-1a37d7001f6c.png)
 
 
+# Conclusion
+
+Une fois vos migration crée et déployé via le CI/CD , elles seront ensuite exécuté côté kubernetes lors du rebuild et du lancement du fichier .jar.
+Il n'y a rien à faire de plus une fois que votre développement en local est fait et que vous êtes sûre que vos migrations fonctionnent , il suffit juste de mergé et déclencher le CI/CD Staging ou Prod pour l'API .
